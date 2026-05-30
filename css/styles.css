@@ -1,0 +1,81 @@
+body, html {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-color: white;
+    text-align: center;
+    position: static;
+    height: auto;
+    width: auto;
+    min-height: auto;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    text-align: center;
+    padding: 20px 5px 20px 5px; 
+    /* Top Right Bottom Left */
+}
+
+nav ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    text-align: center;
+    background-color: whitesmoke;
+    border-right: 0.5px solid pink;
+    width: 100%;
+    height: 100px;
+    padding: 20px 5px 20px 5px;
+    /* Top Right Bottom Left */
+    box-sizing: border-box;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+}
+
+/* Hover state changes text color to blue. Removable. */
+header nav ul li:hover a {
+    color: blue;
+}
+
+/* Selected item glows black */
+header nav ul li.active {
+    background-color: rgba(0, 0, 0, 0.8);
+    transition: all 0.3s ease;
+}
+
+header nav ul li.active a {
+    color: white;
+}
+
+/* Hover state glows green */
+header nav ul li:hover {
+    background-color: forestgreen;
+    transition: all 0.3s ease;
+}
+
+body {
+    background-image: url("../images/massage_img1.avif");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f0e6f6;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.page-content {
+  position: relative;
+  will-change: transform;
+}
